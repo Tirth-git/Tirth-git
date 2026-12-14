@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Pentester and Red Teamer. Breaking systems to secure them." />
+<img src="./header.svg" width="80%" alt="Pentester and Red Teamer. Breaking systems to secure them." />
 
 </div>
 
