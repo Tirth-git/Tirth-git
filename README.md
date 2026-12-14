@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0F766E,100:2EE6D6&height=90&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0F766E,100:2EE6D6&height=50&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2000&pause=800&color=2EE6D6&center=true&vCenter=true&width=480&height=40&lines=%3E+Pentester+%26+Red+Teamer;%3E+Breaking+systems+to+secure+them;%3E+I+write+my+own+scripts" alt="Pentester and Red Teamer. Breaking systems to secure them." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2000&pause=800&color=2EE6D6&center=true&vCenter=true&width=400&height=28&lines=%3E+Pentester+%26+Red+Teamer;%3E+Breaking+systems+to+secure+them;%3E+I+write+my+own+scripts" alt="Pentester and Red Teamer. Breaking systems to secure them." />
 
 </div>
 
