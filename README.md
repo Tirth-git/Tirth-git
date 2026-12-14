@@ -1,9 +1,6 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:2EE6D6&height=70&section=header" width="100%" alt="" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=2EE6D6&center=true&vCenter=true&width=560&height=36&lines=Penetration+Tester+%26+Red+Teamer;Breaking+systems+to+secure+them." alt="Penetration Tester and Red Teamer. Breaking systems to secure them." />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:2EE6D6&height=60&section=header" width="100%" alt="" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=2EE6D6&center=true&vCenter=true&width=560&height=28&lines=Penetration+Tester+%26+Red+Teamer;Breaking+systems+to+secure+them." alt="Penetration Tester and Red Teamer. Breaking systems to secure them." />
 </div>
 
 ### 🙋 Who am I?
