@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:2EE6D6&height=100&section=header&text=Tirth%20Sharma&fontColor=ffffff&fontSize=32&fontAlignY=40" width="100%" alt="Tirth Sharma" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=700&color=2EE6D6&center=true&vCenter=true&width=460&height=28&lines=Pentester+%26+Red+Teamer;Breaking+systems+to+secure+them;I+write+my+own+scripts" alt="Pentester and Red Teamer. Breaking systems to secure them." />
+<img src="./header.svg" width="100%" alt="Pentester and Red Teamer. Breaking systems to secure them." />
 
 </div>
 
@@ -18,7 +16,13 @@
 - 🚩 Sharpening my skills through Capture The Flag (CTF) hacking challenges
 
 ### 🧰 What tools do I use?
-`Python` · `Java` · `C++` · `Linux`
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 
 ### 📫 How to reach me?
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tirth-sharma-a146322a0)
